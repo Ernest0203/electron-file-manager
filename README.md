@@ -44,7 +44,33 @@ electron-react-starter/
 - `npm run build:react` - сборка React приложения
 - `npm run build:electron` - сборка Electron приложения
 - `npm run pack` - создание unpacked дистрибутива
-- `npm run dist` - создание готового инсталлятора
+- `npm run dist` - создание инсталлятора (.exe, .dmg, .AppImage)
+
+## 📦 Создание инсталлятора
+
+### Для Windows:
+```bash
+npm run dist
+```
+Создаст `dist-electron/File Manager Setup 1.0.0.exe`
+
+### Для macOS:
+```bash
+npm run dist
+```
+Создаст `dist-electron/File Manager-1.0.0.dmg`
+
+### Для Linux:
+```bash
+npm run dist
+```
+Создаст `dist-electron/File Manager-1.0.0.AppImage`
+
+### Тестирование сборки:
+```bash
+npm run pack
+```
+Создаст папку `dist-electron/win-unpacked/` с распакованным приложением для тестирования.
 
 ## 🎯 Встроенные приложения
 
